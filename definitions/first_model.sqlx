@@ -1,0 +1,8 @@
+config {
+    type: "view",
+    schema: "test_ds"
+}
+
+select 
+    "Emmanuel" as prenom,
+    "Yarbanga" as nom
