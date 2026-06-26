@@ -1,8 +1,8 @@
 config {
-    type: "view",
-    schema: "test_ds"
+    type: "table",
 }
 
-select 
-    "Emmanuel" as prenom,
-    "Yarbanga" as nom
+SELECT 
+    "dataform" AS name,
+    "Google"   AS plateform
+    
